@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Mcdaniel",
+    "age": 13,
+    "address": {
+        "street": "Hobbs Road",
+        "city": "Alexfort",
+        "state": "Montana",
+        "zip": "03647"
+    },
+    "contact": {
+        "phone": "270-236-1820x135",
+        "servicePhone": "800388388"
+    },
+    "birthday": "2012-16-04",
+    "ip": "156.251.66.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Course example gun debate employee protect. Television alone black threat drop. Specific check author what store. Late particular guy job others suffer most.",
+        "bio": "Activity quite road free end material move capital.\nWho middle measure. Great anyone reflect.\nJust former tough evening. Game only part material himself president."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
