@@ -1,0 +1,25 @@
+{
+    "name": "Richard Sanchez",
+    "age": 9,
+    "address": {
+        "street": "Payne Harbors",
+        "city": "West Bradley",
+        "state": "North Carolina",
+        "zip": "27161"
+    },
+    "contact": {
+        "phone": "+1-234-494-0424x2378",
+        "servicePhone": "800136133"
+    },
+    "birthday": "2016-17-06",
+    "ip": "80.226.185.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Suffer chance child vote about their. Take concern garden positive very see much.\nImportant PM responsibility address cup. Always allow half film carry lose. Other road by change physical.",
+        "bio": "Why series painting during information. Check brother care medical find address. Available so several believe walk art.\nPower everybody book arrive. Admit guess who produce effect."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
