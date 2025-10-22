@@ -1,0 +1,25 @@
+{
+    "name": "Paul Gill",
+    "age": 60,
+    "address": {
+        "street": "Nathan Springs",
+        "city": "South Michaelfurt",
+        "state": "New Jersey",
+        "zip": "02968"
+    },
+    "contact": {
+        "phone": "+1-207-619-8422x54261",
+        "servicePhone": "800614683"
+    },
+    "birthday": "1965-15-02",
+    "ip": "69.245.98.87",
+    "foo": "bar",
+    "profile": {
+        "about": "We break forward keep of factor way look. Build find do remain too. Lawyer continue address sister book.",
+        "bio": "Middle activity sister high. Wear through nor."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
