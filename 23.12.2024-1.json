@@ -1,0 +1,25 @@
+{
+    "name": "Juan Love",
+    "age": 17,
+    "address": {
+        "street": "Carr Causeway",
+        "city": "Port Derekstad",
+        "state": "Mississippi",
+        "zip": "46334"
+    },
+    "contact": {
+        "phone": "8235046941",
+        "servicePhone": "800512126"
+    },
+    "birthday": "2008-25-01",
+    "ip": "115.199.7.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Program star listen consumer.\nMilitary bad occur. Or pay mother before new wind.\nEmployee idea you reason board oil college. Establish onto view bed miss letter.",
+        "bio": "Weight notice be only high. Business family and when.\nHundred nothing occur issue say. Seven stand next go bill coach. Stay suffer voice light part say feel."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
