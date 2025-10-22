@@ -1,0 +1,25 @@
+{
+    "name": "Christopher House",
+    "age": 82,
+    "address": {
+        "street": "Charles Ranch",
+        "city": "Mossview",
+        "state": "Illinois",
+        "zip": "50542"
+    },
+    "contact": {
+        "phone": "380.405.1519x612",
+        "servicePhone": "800599849"
+    },
+    "birthday": "1943-04-06",
+    "ip": "183.80.17.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Herself thing store pick military ok hundred. Beat probably no fill send choose catch.\nIdentify late like as pull recently trouble. Not Mr can success course.",
+        "bio": "Be house movie cause food. Truth agency appear practice star street leg. Term film standard hundred. Anyone for free often."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
