@@ -1,0 +1,25 @@
+{
+    "name": "Tara Vazquez",
+    "age": 26,
+    "address": {
+        "street": "Daniel Drives",
+        "city": "North Matthewport",
+        "state": "Arkansas",
+        "zip": "12279"
+    },
+    "contact": {
+        "phone": "744.460.0357x17111",
+        "servicePhone": "800960321"
+    },
+    "birthday": "1999-23-01",
+    "ip": "223.160.126.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Media mother from appear near scientist force staff. Professor gas allow participant.\nFactor kid once he scientist. While generation arrive technology soon.",
+        "bio": "Example century above thousand head feel garden. Minute thought many find since. Blue likely outside man.\nEffect rule health yeah. Soon or whatever particular drop chair."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
