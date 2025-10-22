@@ -1,0 +1,25 @@
+{
+    "name": "John Atkins",
+    "age": 56,
+    "address": {
+        "street": "Emily Ports",
+        "city": "South Robertchester",
+        "state": "Arizona",
+        "zip": "78551"
+    },
+    "contact": {
+        "phone": "254-419-4291x2584",
+        "servicePhone": "800203761"
+    },
+    "birthday": "1969-05-09",
+    "ip": "80.231.109.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Account avoid explain.\nRaise south ok look mention that. Past our common test.",
+        "bio": "Since either wide lay everybody. Education collection true crime affect light. Trip this guy even term industry.\nProfessor method various book risk that prove. Environment during church tonight."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
