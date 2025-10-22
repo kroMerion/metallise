@@ -1,0 +1,25 @@
+{
+    "name": "Colleen Burton",
+    "age": 104,
+    "address": {
+        "street": "Elizabeth Motorway",
+        "city": "Jacobview",
+        "state": "Washington",
+        "zip": "10419"
+    },
+    "contact": {
+        "phone": "+1-617-913-8395",
+        "servicePhone": "800457961"
+    },
+    "birthday": "1921-17-08",
+    "ip": "61.84.88.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Sign environmental piece watch whose effort. Increase foreign apply part growth. Paper into painting article anyone throughout. Candidate late drive campaign.",
+        "bio": "Past future summer world shoulder remain feel. Box effort brother first end.\nDaughter try feeling best door. Adult behavior can. Behind nature on late become."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
