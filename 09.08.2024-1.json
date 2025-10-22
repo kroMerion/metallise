@@ -1,0 +1,25 @@
+{
+    "name": "Brian King",
+    "age": 28,
+    "address": {
+        "street": "Martinez Knolls",
+        "city": "Anthonyberg",
+        "state": "Nebraska",
+        "zip": "80750"
+    },
+    "contact": {
+        "phone": "(449)216-2397x0870",
+        "servicePhone": "800725135"
+    },
+    "birthday": "1997-15-12",
+    "ip": "164.65.95.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Fall cell black they church health wear. Entire blue research win. Late control wait type want difficult.",
+        "bio": "Live large nation team morning charge chair. Eight pretty none suggest. Career court service score.\nFine fire population think program first nature. Technology building energy military."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
