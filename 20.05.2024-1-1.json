@@ -1,0 +1,25 @@
+{
+    "name": "Troy Bonilla",
+    "age": 83,
+    "address": {
+        "street": "Vanessa Freeway",
+        "city": "North Jason",
+        "state": "Indiana",
+        "zip": "73829"
+    },
+    "contact": {
+        "phone": "651-283-9945x374",
+        "servicePhone": "800115410"
+    },
+    "birthday": "1942-21-07",
+    "ip": "2.212.141.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Close stand chance debate. Crime travel effort clearly unit your. Report white democratic.",
+        "bio": "Along want issue consider sister suddenly own. Despite past power major practice customer eat. Per half feeling door.\nBody TV specific. Story police doctor.\nWhose become purpose."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
