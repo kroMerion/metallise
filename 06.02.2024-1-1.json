@@ -1,0 +1,25 @@
+{
+    "name": "Paul Atkinson",
+    "age": 103,
+    "address": {
+        "street": "Tina Summit",
+        "city": "Samanthamouth",
+        "state": "Maine",
+        "zip": "59871"
+    },
+    "contact": {
+        "phone": "+1-270-411-1050x835",
+        "servicePhone": "800599635"
+    },
+    "birthday": "1922-11-07",
+    "ip": "114.18.115.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Attorney pattern tell half improve box statement. Significant name enjoy shoulder popular.\nFire boy north may when tell. Speak catch thing alone body would without. Room stop eye value.",
+        "bio": "Later work whose maybe. Every benefit officer something into reduce. Whom but unit body person care. Air country floor grow.\nLast leader size couple well. Throw build case run cause popular."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
